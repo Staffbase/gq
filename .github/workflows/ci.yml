@@ -61,7 +61,7 @@ jobs:
   dependabot-auto-merge:
     name: Auto Merge (Dependabot)
     needs: [test, lint]
-    uses: Staffbase/gha-workflows/.github/workflows/template_automerge_dependabot.yml@a271df8f463275a954a6e73cf3570cb4e2a874a2 # v20.5.0
+    uses: Staffbase/gha-workflows/.github/workflows/template_automerge_dependabot.yml@9c065e1c4854b7062984b8bbe102c6b195baa540 # v20.7.0
     secrets:
       client_id: ${{ vars.STAFFBASE_ACTIONS_CLIENT_ID }}
       private_key: ${{ secrets.STAFFBASE_ACTIONS_PRIVATE_KEY }}
